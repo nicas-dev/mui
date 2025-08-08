@@ -11,7 +11,8 @@
 
     {{-- Metro UI --}}
     <link rel="stylesheet" href="{{ asset('css/metro_dev.css')}}"/>
-    <link rel="stylesheet" href="{{ asset('css/icons_dev.css')}}"/>
+    <link rel="stylesheet" href="{{ asset('css/icons.css')}}"/>
+    <link rel="stylesheet" href="{{ asset('css/styles.css')}}"/>
     
     {{-- Livewire styles --}}
     @livewireStyles
